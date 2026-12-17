@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: reset=0 enable=1 a=1 b=1,1,1,PASS,"validation/test_log.txt, line starting 'CHECK T01'"
+T02,Missing or empty input: input_b empty (synthetic),REJECT: missing input_b,REJECT: missing input_b,PASS,"validation/test_log.txt, line starting 'CHECK T02'"
+T03,Constraint violation: input_a=2 (synthetic),REJECT: input_a=2 is not 0/1,REJECT: input_a=2 is not 0/1,PASS,"validation/test_log.txt, line starting 'CHECK T03'"
+T04,Reset priority: reset=1 enable=1 a=1 b=1,0,0,PASS,"validation/test_log.txt, line starting 'CHECK T04'"

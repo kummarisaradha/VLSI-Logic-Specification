@@ -1,0 +1,21 @@
+T01 reset=0 enable=0 input_a=0 input_b=0 expected=0 observed=0 PASS
+T02 reset=0 enable=0 input_a=0 input_b=1 expected=0 observed=0 PASS
+T03 reset=0 enable=0 input_a=1 input_b=0 expected=0 observed=0 PASS
+T04 reset=0 enable=0 input_a=1 input_b=1 expected=0 observed=0 PASS
+T05 reset=0 enable=1 input_a=0 input_b=0 expected=0 observed=0 PASS
+T06 reset=0 enable=1 input_a=0 input_b=1 expected=0 observed=0 PASS
+T07 reset=0 enable=1 input_a=1 input_b=0 expected=0 observed=0 PASS
+T08 reset=0 enable=1 input_a=1 input_b=1 expected=1 observed=1 PASS
+T09 reset=1 enable=0 input_a=0 input_b=0 expected=0 observed=0 PASS
+T10 reset=1 enable=0 input_a=0 input_b=1 expected=0 observed=0 PASS
+T11 reset=1 enable=0 input_a=1 input_b=0 expected=0 observed=0 PASS
+T12 reset=1 enable=0 input_a=1 input_b=1 expected=0 observed=0 PASS
+T13 reset=1 enable=1 input_a=0 input_b=0 expected=0 observed=0 PASS
+T14 reset=1 enable=1 input_a=0 input_b=1 expected=0 observed=0 PASS
+T15 reset=1 enable=1 input_a=1 input_b=0 expected=0 observed=0 PASS
+T16 reset=1 enable=1 input_a=1 input_b=1 expected=0 observed=0 PASS
+SWEEP: 16/16 passed; 16/16 unique input combinations
+CHECK T01 input={'reset': '0', 'enable': '1', 'input_a': '1', 'input_b': '1'} expected='1' observed='1' PASS
+CHECK T02 input={'reset': '0', 'enable': '1', 'input_a': '1', 'input_b': ''} expected='REJECT: missing input_b' observed='REJECT: missing input_b' PASS
+CHECK T03 input={'reset': '0', 'enable': '1', 'input_a': '2', 'input_b': '1'} expected='REJECT: input_a=2 is not 0/1' observed='REJECT: input_a=2 is not 0/1' PASS
+CHECK T04 input={'reset': '1', 'enable': '1', 'input_a': '1', 'input_b': '1'} expected='0' observed='0' PASS
